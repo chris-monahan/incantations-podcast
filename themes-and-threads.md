@@ -47,5 +47,6 @@ Ideas raised but not yet told. Move each one into the list above once an episode
 
 - **Databases, continued.** The free databases and MySQL's storage engines (InnoDB, MyISAM, MariaDB's XtraDB detour); SQL dialect fragmentation; scale; filing cabinets to tables. The pointers-versus-tables worked example is still owed (ep 6).
 - **Version control.** Liked as a candidate alongside text and databases; still untold. Fossil and Hipp's case against rewriting history are introduced in ep 7, so the episode can build on them (Hipp calls Git perfectly designed for the Linux kernel, just not for his team).
+- **Trust as a feature.** Trust held by people (a team's word, a promise to 2050, a private test suite) versus trust built into the machine (Rust, strict types). Raised after ep 7; in its further ideas.
 - **Episode 3 rework.** The war for developers, told chronologically with the 1998 antitrust case as the hinge.
 - **Don't retread** Multics, Python, or the JavaScript-to-TypeScript story.

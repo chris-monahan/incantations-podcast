@@ -134,3 +134,12 @@ Found in searches, worth opening to verify specific lines:
 - [Introducing Limbo: a complete rewrite of SQLite in Rust](https://turso.tech/blog/introducing-limbo-a-complete-rewrite-of-sqlite-in-rust) (Turso, December 2024).
 
 Leads from memory, not yet checked: [When to use SQLite](https://www.sqlite.org/whentouse.html) (the fopen line), [SQLite as an application file format](https://www.sqlite.org/appfileformat.html), [35% faster than the filesystem](https://www.sqlite.org/fasterthanfs.html), [Datatypes in SQLite](https://www.sqlite.org/datatype3.html) and [STRICT tables](https://www.sqlite.org/stricttables.html) (3.37, 2021), [write-ahead logging](https://www.sqlite.org/wal.html) (3.7.0, 2010), [the official WebAssembly build](https://sqlite.org/wasm) (3.40, 2022), Litestream's 2021 launch, Cloudflare D1, and Rails 8's SQLite work.
+
+## Further ideas
+
+**Trust as a feature, held by people rather than the machine**
+
+- Your idea, raised after the telling: trust is one of SQLite's real features, and the interesting part is how it's achieved. Rust, or a strictly typed database, builds trust into the machine: the compiler or the database won't let you do the wrong thing. SQLite does nearly the opposite. It will store a banana in an integer column, and its trust rests on a human contract instead: a small team who answer for every line, a promise to support it until 2050, and a test suite only they hold.
+- TH3 is the key example, and it corrects the telling's line that it's part of how they make a living. TH3 (Test Harness 3) is written in plain C rather than Tcl, so it can run on the actual embedded device against the exact compiled binary that ships. In avionics you have to show that the code that flies is tested, not just the source, and TH3 is what gives 100% branch and MC/DC coverage of that shipped code. Hipp has said it has sold no copies. It's kept proprietary because it's the team's edge: anyone can copy the public domain code, but without TH3 nobody else can vouch for a modified version to that standard. So it isn't a product. It's the reason customers trust the team and keep funding the Consortium.
+- It ties back to the blessing and the code of ethics: the whole project runs on people keeping their word.
+- Where it could go: a thread through parts three to five in a revision, or an angle for a later episode on trust in software, set against Rust and type systems.
