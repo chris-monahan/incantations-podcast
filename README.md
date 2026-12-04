@@ -8,6 +8,7 @@ Scripts for *Incantations*, a long-form narrated podcast series about the histor
   - `<episode-name>-summary.md` — a brief summary: the angle, chapter beats, and what the episode covers. Read these first for context.
   - `<episode-name>-full-script.md` — the full script. It may end with addenda, editorial notes, sources and further ideas.
 - `themes-and-threads.md` — running themes, recurring people and events, and open threads, with the episodes where each appears.
+- `future-episodes.md` — suggested topics for upcoming episodes, not yet chosen.
 
 When a new episode is added, it gets its own folder with a full script and a summary, and any new or reused threads go into `themes-and-threads.md`.
 
