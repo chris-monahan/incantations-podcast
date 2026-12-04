@@ -1,6 +1,6 @@
 # Episode 4: PHP: The Accidental Language — summary
 
-Script: [episodes/04-php-the-accidental-language.md](../episodes/04-php-the-accidental-language.md) (main) · [Fable rewrite](../episodes/04-php-the-accidental-language-fable-rewrite.md) (alternate)
+Script: [php-the-accidental-language-full-script.md](php-the-accidental-language-full-script.md) (main) · [Fable rewrite](php-the-accidental-language-full-script-fable-rewrite.md) (alternate)
 
 **Angle.** A language built by someone who wanted to program less, which spent machine time to save human time and then spent thirty years taking that back. It ends with Laravel, its best-loved framework, moving to Rust because "the humans aren't doing the typing any more".
 

@@ -1,6 +1,6 @@
 # Episode 1: History of Programming Languages — summary
 
-Script: [episodes/01-history-of-programming-languages.md](../episodes/01-history-of-programming-languages.md)
+Script: [history-of-programming-languages-full-script.md](history-of-programming-languages-full-script.md)
 
 **Angle.** Rather than a timeline, a handful of strange bets about what humans should write and what the machine can work out for itself. It closes on the idea that each bet freed people up and hid something they then had to learn to manage. This is the broadest episode, and most of the series' callbacks come from it.
 

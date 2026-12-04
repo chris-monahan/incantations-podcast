@@ -1,6 +1,6 @@
 # Episode 5: Text: From Metal Type to Emoji — summary
 
-Script: [episodes/05-text-from-metal-type-to-emoji.md](../episodes/05-text-from-metal-type-to-emoji.md)
+Script: [text-from-metal-type-to-emoji-full-script.md](text-from-metal-type-to-emoji-full-script.md)
 
 **Angle.** The first episode not about a language. A letter goes from a piece of metal you can hold to a number everyone has agreed on, and at each step some of the old machinery stays behind in the new. The listener chose the angle: from physical machinery that makes and captures symbols to ever more abstract, electronic text. Told part by part on 3 December 2026, then fact-checked.
 

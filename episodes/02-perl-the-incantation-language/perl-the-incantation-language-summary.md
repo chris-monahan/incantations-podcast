@@ -1,6 +1,6 @@
 # Episode 2: Perl: The Incantation Language — summary
 
-Script: [episodes/02-perl-the-incantation-language.md](../episodes/02-perl-the-incantation-language.md)
+Script: [perl-the-incantation-language-full-script.md](perl-the-incantation-language-full-script.md)
 
 **Angle.** Perl as a linguist's language, and the source of the series' "spellcraft" framing. It closes on two points: Perl wasn't killed by a better language but weakened by its own promise of a better future, and its magic came from a time when the machine underneath was exposed.
 

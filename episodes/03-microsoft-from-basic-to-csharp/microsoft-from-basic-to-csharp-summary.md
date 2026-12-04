@@ -1,6 +1,6 @@
 # Episode 3: Microsoft: From BASIC to C# — summary
 
-Script: [episodes/03-microsoft-from-basic-to-csharp.md](../episodes/03-microsoft-from-basic-to-csharp.md)
+Script: [microsoft-from-basic-to-csharp-full-script.md](microsoft-from-basic-to-csharp-full-script.md)
 
 **Angle.** A language company that became a platform company. It closes with Microsoft, which once sold a Unix and then abandoned it, putting Linux inside Windows. The listener felt the Windows half and the languages half lacked cohesion, but wants the original text left as it is.
 

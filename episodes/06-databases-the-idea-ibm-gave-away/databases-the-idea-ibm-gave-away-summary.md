@@ -1,6 +1,6 @@
 # Episode 6: Databases: The Idea IBM Gave Away — summary
 
-Script: [episodes/06-databases-the-idea-ibm-gave-away.md](../episodes/06-databases-the-idea-ibm-gave-away.md)
+Script: [databases-the-idea-ibm-gave-away-full-script.md](databases-the-idea-ibm-gave-away-full-script.md)
 
 **Angle.** Codd's relational model separated what you ask for from how the data is kept. IBM had the idea and proved it worked, and the money went to a man who read the papers. A later generation threw it away for scale and spent ten years finding out why it was there. Told live on 3 December 2026, then partly fact-checked.
 
