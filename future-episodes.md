@@ -18,6 +18,6 @@ From railway time and telegraph-synchronised clocks to the Unix epoch, time zone
 
 Engelbart's 1968 "mother of all demos", Xerox PARC, and how folders, files and the wastebasket came straight from the physical office. Be careful not to retread ep 1's account of PARC and Jobs's visit. Lean on Engelbart and the office metaphors instead.
 
-## Oracle and MySQL (databases, continued)
+## Databases, continued
 
-Larry Ellison building Oracle on IBM's published research, later ending up owning MySQL, and the MariaDB split that followed. It could also carry the leftover database threads: storage engines (InnoDB, MyISAM), what a database engine is, and SQL dialects drifting apart. See ep 6's further ideas and the "Databases, continued" open thread.
+Oracle and MySQL's ownership were told in ep 9. Still untold: SQL dialects drifting apart, and a closer look at what a database engine is. See ep 6's further ideas.
